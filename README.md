@@ -67,8 +67,11 @@ Implements pooling where surplus ships offset deficit ships.
 ### Backend
 
 cd backend
+
 npm install
+
 npx prisma migrate dev
+
 npm run dev
 
 Server runs on:
@@ -80,7 +83,9 @@ http://localhost:3000
 ### Frontend
 
 cd frontend
+
 npm install
+
 npm run dev
 
 Frontend runs on:
